@@ -34,7 +34,8 @@ L'archive contient :
 
 - Les pages HTML (`index.html`, `our_products.html`, `who_are_we.html`, `contact.html`)
 - Les feuilles de style (`style.css`, `style-menu.css`, `style-polices.css`)
-- Les visuels (`SciFi.jpg`, `fond polygone.png`)
+- Bootstrap 4.0.0 (`bootstrap/css/bootstrap.css`)
+- Les visuels (`SciFi.jpg`, `fond polygone.png`, `img/fleche.png`)
 - Le logo medisight : `logo_couleur.svg` (source vectorielle), `logo_couleur.png` et `img/logo_couleur.ico` (icône du menu et de l'onglet)
 - Le script `send_mail.php`
 
@@ -53,5 +54,5 @@ Puis ouvrez <http://localhost:8000> dans votre navigateur. Le serveur PHP n'est 
 ## Technologies
 
 - HTML5 / CSS3
-- Bootstrap
+- Bootstrap 4.0.0 (CSS inclus dans l'archive ; jQuery, Popper.js et le JavaScript de Bootstrap sont chargés depuis un CDN)
 - PHP (envoi d'emails)
