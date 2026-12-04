@@ -2,7 +2,7 @@
 
 > Le regard de la technologie sur la santé.
 
-**medisight** (anciennement *Abstergo's Eye*) est un site web vitrine qui présente les technologies au service de la médecine : intelligence artificielle, robotique, dispositifs connectés et réglementation des dispositifs médicaux.
+**medisight** est un site web vitrine qui présente les technologies au service de la médecine : intelligence artificielle, robotique, dispositifs connectés et réglementation des dispositifs médicaux.
 
 ## Contenu du site
 
