@@ -22,28 +22,35 @@
 
 ## Structure du dépôt
 
+Tout le site se trouve dans le dossier `site/` :
+
 ```
 .
 ├── README.md
-└── HTML/
-    └── CSS/
-        └── medisight.zip   # sources du site (HTML, CSS, images, PHP)
+└── site/
+    ├── index.html              # pages du site
+    ├── our_products.html
+    ├── who_are_we.html
+    ├── contact.html
+    ├── send_mail.php           # traitement du formulaire de contact
+    ├── style.css               # feuilles de style
+    ├── style-menu.css
+    ├── style-polices.css
+    ├── bootstrap/
+    │   └── css/
+    │       └── bootstrap.css   # Bootstrap 4.0.0
+    ├── img/
+    │   ├── fleche.png          # puce des listes
+    │   └── logo_couleur.ico    # icône de l'onglet
+    ├── logo_couleur.svg        # logo medisight (source vectorielle)
+    ├── logo_couleur.png        # logo medisight
+    ├── SciFi.jpg               # image de fond
+    └── fond polygone.png
 ```
-
-L'archive contient :
-
-- Les pages HTML (`index.html`, `our_products.html`, `who_are_we.html`, `contact.html`)
-- Les feuilles de style (`style.css`, `style-menu.css`, `style-polices.css`)
-- Bootstrap 4.0.0 (`bootstrap/css/bootstrap.css`)
-- Les visuels (`SciFi.jpg`, `fond polygone.png`, `img/fleche.png`)
-- Le logo medisight : `logo_couleur.svg` (source vectorielle), `logo_couleur.png` et `img/logo_couleur.ico` (icône du menu et de l'onglet)
-- Le script `send_mail.php`
 
 ## Lancer le site en local
 
-```bash
-unzip HTML/CSS/medisight.zip -d site
-```
+Depuis la racine du dépôt :
 
 ```bash
 cd site && php -S localhost:8000
@@ -66,7 +73,7 @@ Pour l'utiliser en ligne :
 - l'hébergement doit exécuter PHP et permettre l'envoi d'emails avec `mail()` ;
 - l'adresse qui reçoit les messages se règle dans la constante `DESTINATAIRE`, en haut de `send_mail.php`.
 
-En local, `php -S` n'envoie pas d'emails tant qu'aucun programme d'envoi n'est configuré. Pour voir les messages sans les envoyer, ils peuvent être écrits dans un fichier :
+En local, `php -S` n'envoie pas d'emails tant qu'aucun programme d'envoi n'est configuré. Pour voir les messages sans les envoyer, ils peuvent être écrits dans un fichier (commande à lancer depuis `site/`) :
 
 ```bash
 php -S localhost:8000 -d sendmail_path="tee -a mails.txt > /dev/null"
@@ -75,5 +82,5 @@ php -S localhost:8000 -d sendmail_path="tee -a mails.txt > /dev/null"
 ## Technologies
 
 - HTML5 / CSS3
-- Bootstrap 4.0.0 (CSS inclus dans l'archive ; jQuery, Popper.js et le JavaScript de Bootstrap sont chargés depuis un CDN)
+- Bootstrap 4.0.0 (CSS inclus dans `site/bootstrap/` ; jQuery, Popper.js et le JavaScript de Bootstrap sont chargés depuis un CDN)
 - PHP (envoi d'emails)

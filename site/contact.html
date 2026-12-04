@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <style type="text/css"></style>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.css" />
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <link rel="stylesheet" type="text/css" href="style-menu.css" />
+    <link rel="stylesheet" type="text/css" href="style-polices.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+
+    <link rel="icon" type="image/ico" href="img/logo_couleur.ico" />
+
+    <title>Contact</title>
+
+</head>
+
+<body class="container-fluid">
+
+    <header>
+        <div class="row">
+            <h1 class="col-12" style="text-align:center;"><a href="index.html">Contact</a></h1>
+        </div>
+    </header>
+
+    <main>
+        <div class="page col-lg-10 offset-lg-1 d-lg-block d-none">
+            <nav>
+                <div class="row">
+                    <div class="col-lg-12 d-lg-block d-none">
+                        <ul id="menu">
+                            <div>
+                                <a href="index.html" class="dropbtn"><img src="logo_couleur.svg" alt="Logo medisight en couleur" title="Logo medisight en couleur" class="c1" /></a>
+                            </div>
+                            <div class="row">
+                                <li class="droptruc">
+                                    <a href="our_products.html" class="dropbtn" id="ourproducts1">Our products</a>
+                                    <div class="droptruc-content" id="ourproducts1">
+                                        <a href="our_products.html#deepLear">DeepLearning</a>
+                                        <a href="our_products.html#prot">Prothèses</a>
+                                        <a href="our_products.html#robot">Robot chirurgien</a>
+                                        <a href="our_products.html#imMédi">Imagerie Médicale</a>
+                                    </div>
+                                </li>
+                                <li class="droptruc">
+                                    <a href="who_are_we.html" class="dropbtn" id="whoarewe">Who are we ?</a>
+                                    <div class="droptruc-content" id="whoarewe">
+                                        <a href="who_are_we.html#objCo">Objets connectés</a>
+                                        <a href="who_are_we.html#appMo">Applications mobiles et sites web</a>
+                                    </div>
+                                <li class="droptruc">
+                                    <a href="contact.html" class="dropbtn" id="contact">Contact</a>
+                                </li>
+                            </div>
+                            <script>
+                                function adjust_textarea(h) {
+                                    h.style.height = "20px";
+                                    h.style.height = (h.scrollHeight) + "px";
+                                }
+                            </script>
+
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+            <div class="txt" style="margin-left: 4em; margin-right: 4em;">
+                <div>
+                    <p class="statut-envoi" role="status" hidden></p>
+                    <form action="send_mail.php" name="envoi" method="post">
+                        <input type="text" name="nom" size=50 maxlength=50 placeholder="Nom" aria-label="Nom" required />
+                        <input type="email" name="email" size=50 maxlength=100 placeholder="Email" aria-label="Email" required />
+                        <textarea name="message" placeholder="Message" maxlength=500 aria-label="Message" onkeyup="adjust_textarea(this)" required></textarea>
+                        <input type="text" name="site" class="champ-piege" tabindex="-1" autocomplete="off" aria-hidden="true" />
+                        <input class="envoi" type="submit" value="Send Message" />
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="d-lg-none d-block timenu">
+
+            <div class="pos-f-t timenu" style="left: 0; top: 0; position: fixed;">
+                <div class="collapse" id="navbarToggleExternalContent">
+                    <div class="bg-dark p-4 grantimenu">
+                        <p><a href="who_are_we.html">Who are we ?</a></p>
+                        <p><a href="our_products.html">Our products</a></p>
+                        <p><a href="contact.html">Contact</a></p>
+                    </div>
+                </div>
+                <nav class="navbar navbar-dark bg-dark titimenu">
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </nav>
+            </div>
+
+            <div class="txt" style="margin-left: 4em; margin-right: 4em;">
+                <form action="send_mail.php" method="post">
+                    <h1>Contact form</h1>
+
+                    <p class="statut-envoi" role="status" hidden></p>
+
+                    <div id="from">
+                        <label for="name">Nom</label>
+                        <input type="text" id="name" name="nom" maxlength="50" required>
+                    </div>
+
+                    <div id="reply">
+                        <label for="mail">Email</label>
+                        <input type="email" id="mail" name="email" maxlength="100" required>
+                    </div>
+
+                    <div id="message">
+                        <label for="msg">Votre message :</label>
+                        <textarea id="msg" name="message" maxlength="500" required></textarea>
+                    </div>
+
+                    <input type="text" name="site" class="champ-piege" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+                    <div class="button">
+                        <button type="submit">Envoyer le message</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+
+    <footer class="d-none d-lg-block">
+        <div class="row">
+            <h2 class="col-3" style="margin-left: 1.2em;"><a href="our_products.html">Our products</a></h2>
+            <h2 class="col-3"><a href="who_are_we.html">Who are we ?</a></h2>
+            <h2 class="col-3"><a href="index.html">Classification</a></h2>
+        </div>
+        <div class="row">
+            <ul class="col-3" style="margin-left: 1.2em;">
+                <li> <a href="our_products.html#deepLear">Deep Learning</a></li>
+                <li> <a href="our_products.html#prot">Prothèses</a></li>
+                <li> <a href="our_products.html#robot">Robot chirurgien</a></li>
+                <li> <a href="our_products.html#imMédi">Imagerie médicale</a></li>
+                <li> <a href="our_products.html#mabu">Mabu, un compagnon de soin personnalisé</a></li>
+            </ul>
+            <ul class="col-3">
+                <li> <a href="who_are_we.html#objCo">Objets connectés</a></li>
+                <li> <a href="who_are_we.html#appMo">Applications mobiles et sites web</a></li>
+            </ul>
+            <ul class="col-3">
+                <li> <a href="index.html">Les règles d'application</a></li>
+                <li> <a href="index.html">Les règles particulières</a></li>
+            </ul>
+        </div>
+
+        <h2 style="text-align: center;"> <a href="index.html">Retour à l'accueil</a></h2>
+    </footer>
+
+    <script>
+        // Affiche le résultat de l'envoi transmis par send_mail.php (?envoi=...)
+        (function () {
+            var messages = {
+                ok: "Merci, votre message a bien été envoyé.",
+                invalide: "Le message n'a pas été envoyé : vérifiez votre nom, votre adresse email et votre message.",
+                erreur: "Le message n'a pas pu être envoyé. Veuillez réessayer plus tard."
+            };
+            var statut = new URLSearchParams(window.location.search).get("envoi");
+            if (!messages.hasOwnProperty(statut)) {
+                return;
+            }
+            document.querySelectorAll(".statut-envoi").forEach(function (p) {
+                p.textContent = messages[statut];
+                p.className += statut === "ok" ? " statut-ok" : " statut-erreur";
+                p.hidden = false;
+            });
+        })();
+    </script>
+
+</body>
+
+</html>
