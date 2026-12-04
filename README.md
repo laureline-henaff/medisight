@@ -34,7 +34,8 @@ L'archive contient :
 
 - Les pages HTML (`index.html`, `our_products.html`, `who_are_we.html`, `contact.html`)
 - Les feuilles de style (`style.css`, `style-menu.css`, `style-polices.css`)
-- Les visuels (`logo_couleur.png`, `SciFi.jpg`, `fond polygone.png`)
+- Les visuels (`SciFi.jpg`, `fond polygone.png`)
+- Le logo medisight : `logo_couleur.svg` (source vectorielle), `logo_couleur.png` et `img/logo_couleur.ico` (icône du menu et de l'onglet)
 - Le script `send_mail.php`
 
 ## Lancer le site en local
