@@ -27,7 +27,7 @@
 ├── README.md
 └── HTML/
     └── CSS/
-        └── Abstergo_s_Eye_2.zip   # sources du site (HTML, CSS, images, PHP)
+        └── medisight.zip   # sources du site (HTML, CSS, images, PHP)
 ```
 
 L'archive contient :
@@ -40,7 +40,7 @@ L'archive contient :
 ## Lancer le site en local
 
 ```bash
-unzip HTML/CSS/Abstergo_s_Eye_2.zip -d site
+unzip HTML/CSS/medisight.zip -d site
 ```
 
 ```bash
