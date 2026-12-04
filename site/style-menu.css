@@ -1,0 +1,161 @@
+nav li {
+    list-style: none;
+}
+
+nav a,
+.dropbtn {
+    display: inline-block;
+    color: black;
+    /*background-color: lightgray;*/
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+nav li a:hover,
+.droptruc:hover {
+    background-color: #7896B5;
+    animation-name: couleur1;
+    animation-duration: 0.5s;
+}
+
+/*@keyframes couleur1 {
+    from {
+        background-color: white;
+    }
+
+    to {
+        background-color: #7896B5;
+    }
+}*/
+
+nav li.droptruc {
+    display: inline-block;
+}
+
+.droptruc-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    animation-name: defil_ombre;
+    animation-duration: 1s;
+    justify-content: center;
+}
+
+@keyframes defil_ombre {
+    from {
+        box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 0.2);
+    }
+
+    to {
+        box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    }
+}
+
+.droptruc-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    animation-name: defil_longueur;
+    animation-duration: 0.5s;
+    transition: 0.5s;
+    font-weight: 600;
+
+}
+
+@keyframes defil_longueur {
+    from {
+        padding: 0px 0px;
+    }
+
+    to {
+        padding: 12px 16px;
+    }
+}
+
+.droptruc-content a:hover {
+    animation-name: defil_longueur;
+    animation-duration: 0s;
+    color: rgb(255 164 8);
+}
+
+.droptruc:hover .droptruc-content {
+    display: block;
+}
+
+
+.dropbtn,
+.dropbtn:hover {
+    text-decoration: none;
+    /*color: black;*/
+    background-color: white;
+    font-weight: bold;
+}
+
+nav ul {
+    vertical-align: middle;
+    border-style: none;
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: white;
+    width: 100%
+}
+
+#menu {
+    border-radius: 6px;
+    align-items: center;
+}
+
+.timenu a:hover {
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+}
+
+.timenu a {
+    color: #82DDF4;
+}
+
+.timenu {
+    border-radius: 10px;
+    z-index: 2;
+}
+
+.grantimenu {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+
+}
+
+.titimenu {
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.c1 {
+    float: left;
+    box-shadow: none;
+    width: auto;
+    height: 60px;
+    margin: 0;
+}
+
+#whoarewe, #whoarewe a:hover {
+    color: rgb(255 55 0);
+}
+
+#contact {
+    color: rgb(2 151 253);
+}
+
+#ourproducts1, #ouproducts1 a:hover{
+    color: rgb(255 164 8);
+}
