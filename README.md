@@ -38,7 +38,7 @@ Tout le site se trouve dans le dossier `site/` :
     ├── style-polices.css
     ├── bootstrap/
     │   └── css/
-    │       └── bootstrap.css   # Bootstrap 4.0.0
+    │       └── bootstrap.css   # Bootstrap 5.3.9
     ├── img/
     │   ├── fleche.png          # puce des listes
     │   └── logo_couleur.ico    # icône de l'onglet
@@ -82,11 +82,13 @@ php -S localhost:8000 -d sendmail_path="tee -a mails.txt > /dev/null"
 ## Technologies
 
 - HTML5 / CSS3
-- Bootstrap 4.0.0 (CSS inclus dans `site/bootstrap/` ; jQuery, Popper.js et le JavaScript de Bootstrap sont chargés depuis un CDN)
+- Bootstrap 5.3.9. Le CSS est inclus dans `site/bootstrap/` et le bundle JavaScript, qui inclut Popper 2, est chargé depuis jsDelivr avec un contrôle d’intégrité.
 - PHP (envoi d'emails)
 
 ## Suivi des migrations
 
-Le workflow **Migrations Medisight** s’exécute le lundi à 07 h 23 UTC et peut être lancé manuellement depuis l’onglet Actions. À l’activation sur `master`, il compare le CSS Bootstrap local et les références CDN des pages HTML aux versions stables de Bootstrap, jQuery et Popper publiées sur npm. Il crée ou met à jour une issue de suivi si une mise à jour est disponible ou si les versions divergent entre les pages.
+Le workflow **Migrations Medisight** s’exécute le lundi à 07 h 23 UTC et peut être lancé manuellement depuis l’onglet Actions. Il compare le CSS Bootstrap local et le bundle référencé dans les quatre pages aux versions stables de Bootstrap publiées sur npm. Il crée ou met à jour une issue de suivi si une mise à jour est disponible ou si les versions divergent entre les pages.
+
+Pour mettre à jour Bootstrap, remplacer le CSS local par celui de la nouvelle version, mettre à jour l’URL et l’attribut `integrity` du bundle dans les quatre pages, puis tester le menu mobile.
 
 Le workflow vérifie aussi la syntaxe et les redirections du formulaire avec PHP 8.4, 8.5 et 8.6. Ces vérifications désactivent l’envoi de courriels. Le suivi des versions utilise les fichiers déjà servis par le site et laisse les mises à jour à appliquer en pull request.

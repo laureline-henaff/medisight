@@ -59,7 +59,7 @@ jobs:
           check_redirect ok --data 'site=robot'
 
   dependencies:
-    name: Suivi Bootstrap, jQuery et Popper
+    name: Suivi Bootstrap
     if: github.event_name != 'pull_request' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-latest
     timeout-minutes: 5
