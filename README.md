@@ -84,3 +84,9 @@ php -S localhost:8000 -d sendmail_path="tee -a mails.txt > /dev/null"
 - HTML5 / CSS3
 - Bootstrap 4.0.0 (CSS inclus dans `site/bootstrap/` ; jQuery, Popper.js et le JavaScript de Bootstrap sont chargés depuis un CDN)
 - PHP (envoi d'emails)
+
+## Suivi des migrations
+
+Le workflow **Migrations Medisight** s’exécute le lundi à 07 h 23 UTC et peut être lancé manuellement depuis l’onglet Actions. À l’activation sur `master`, il compare le CSS Bootstrap local et les références CDN des pages HTML aux versions stables de Bootstrap, jQuery et Popper publiées sur npm. Il crée ou met à jour une issue de suivi si une mise à jour est disponible ou si les versions divergent entre les pages.
+
+Le workflow vérifie aussi la syntaxe et les redirections du formulaire avec PHP 8.4, 8.5 et 8.6. Ces vérifications désactivent l’envoi de courriels. Le suivi des versions utilise les fichiers déjà servis par le site et laisse les mises à jour à appliquer en pull request.
