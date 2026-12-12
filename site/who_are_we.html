@@ -3,14 +3,14 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <style type="text/css"></style>
     <link rel="stylesheet" href="bootstrap/css/bootstrap.css" />
-    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
     <link rel="stylesheet" type="text/css" href="style.css" />
     <link rel="stylesheet" type="text/css" href="style-menu.css" />
     <link rel="stylesheet" type="text/css" href="style-polices.css" />
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
 
     <link rel="icon" type="image/ico" href="img/logo_couleur.ico" />
 
@@ -36,7 +36,7 @@
                                 <a href="index.html" class="dropbtn"><img src="logo_couleur.svg" alt="Logo medisight en couleur" title="Logo medisight en couleur" class="c1" /></a>
                             </div>
                             <div class="row">
-                                <li class="droptruc">
+                                <li class="droptruc col-auto px-0">
                                     <a href="our_products.html" class="dropbtn" id="ourproducts1">Our products</a>
                                     <div class="droptruc-content" id="ourproducts1">
                                         <a href="our_products.html#deepLear">DeepLearning</a>
@@ -45,13 +45,14 @@
                                         <a href="our_products.html#imMédi">Imagerie Médicale</a>
                                     </div>
                                 </li>
-                                <li class="droptruc">
+                                <li class="droptruc col-auto px-0">
                                     <a href="who_are_we.html" class="dropbtn" id="whoarewe">Who are we ?</a>
                                     <div class="droptruc-content" id="whoarewe">
                                         <a href="who_are_we.html#objCo">Objets connectés</a>
                                         <a href="who_are_we.html#appMo">Applications mobiles et sites web</a>
                                     </div>
-                                <li class="droptruc">
+                                </li>
+                                <li class="droptruc col-auto px-0">
                                     <a href="contact.html" class="dropbtn" id="contact">Contact</a>
                                 </li>
                             </div>
@@ -79,8 +80,8 @@
                         <p><a href="contact.html">Contact</a></p>
                     </div>
                 </div>
-                    <nav class="navbar navbar-dark bg-dark titimenu">
-                        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <nav class="navbar bg-dark titimenu" data-bs-theme="dark">
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
                             <span class="navbar-toggler-icon"></span>
                         </button>
                     </nav>
